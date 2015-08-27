@@ -63,7 +63,9 @@ fn main() {
     uosql::parse::parse_query("SELECT test");
 }
 ```
-Here you have access to all functions and types of the main crate via `uosql`. To compile your executable (and the main crate, if necessary), execute this (replace "parser" with your executable name):
+Here you have access to all functions and types of the main crate via `uosql`. Remember to copy the logger initialization from `main.rs` to get logging output! The logger needs to be initialized before doing anything else.
+
+To compile your executable (and the main crate, if necessary), execute this (replace "parser" with your executable name):
 ```
 $ cargo build --bin parser && ./target/debug/parser
 ```
