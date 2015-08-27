@@ -1,6 +1,36 @@
 Here you can find some notes on how to develop effectively. Especially the correct way to compile the project can save time.
 
-The project contains one main crate, the `uosql-server`. This crate is designed as an executable -- the cargo build command will create this executable in `target/debug/uosql-server`. However, the crate can be used and compiled as library, too. This makes it possible to write other executables that use functions and types of the main crate.
+## Compiler basics
+
+The project contains one main crate, the `uosql-server`. This crate is designed as an executable -- the `cargo build` command will create this executable in `target/debug/uosql-server`. However, the crate can be used and compiled as library, too. This makes it possible to write other executables that use functions and types of the main crate.
+
+To build the server, simply execute:
+```
+cargo build
+```
+
+To build the server, build and run all tests, build all examples and test pretty much everything else, execute:
+```
+cargo test
+```
+
+To generate the documentation, execute:
+```
+cargo doc           # generates html files in /target/doc/
+cargo doc --open    # this will also open the index.html in your browser
+```
+
+To clean your project and delete all temporary objects, execute:
+```
+cargo clean
+```
+
+To update dependencies, execute:
+```
+cargo update
+```
+
+## Develop effectively
 
 There are two possibilities:
 
