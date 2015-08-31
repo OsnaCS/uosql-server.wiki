@@ -1,1 +1,1 @@
-Welcome to the uoSQL-server wiki!
+My sketch of the database server structure: https://myshare.uni-osnabrueck.de/f/dcdcd3364e/?raw=1
